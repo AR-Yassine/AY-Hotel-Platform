@@ -1,0 +1,207 @@
+<?php 
+require('essentials.php');
+require('db_config.php');
+adminLogin();
+session_regenerate_id(true);
+
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <?php require('links.php');?>
+    <?php require('header.php');?>
+
+
+
+</head>
+
+<body class="bg-light">
+    <div class="container-fluid" id="main-content">
+        <div class="row">
+            <div class="col-lg-10 ms-auto p-4 overflow-hidden">
+                
+            <div class="d-flex align-items-center justify-content-between mb-4">
+                <h3>DASHBOARD</h3>
+                <h6 class="'badge bg-danger py-2 px-3 rounded">Shutdown Mode is Active!</h6>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-3 mb-4">
+                    <a href="#" class="text-decoration-none">
+                        <div class="card text-center text-success p-3">
+                            <h6>New Bookings</h6>
+                            <h1 class="mt-2 mb-0">2</h1>
+                        </div>
+                     </a>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <a href="#" class="text-decoration-none">
+                        <div class="card text-center text-danger p-3">
+                            <h6>Refund Bookings</h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                        </div>
+                     </a>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <a href="user_queries.php" class="text-decoration-none">
+                        <div class="card text-center text-success p-3">
+                            <h6>User Queries</h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                        </div>
+                     </a>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <a href="#" class="text-decoration-none">
+                        <div class="card text-center text-warning p-3">
+                            <h6>Ratings and Reviews</h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                        </div>
+                     </a>
+                </div>
+
+
+
+                </div>
+
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3>Booking Analytics</h3>
+                <select class="form-select shadow-none bg-light w-auto">
+                <option value="1">Past 30 days</option>
+                <option value="2">Past 90 days</option>
+                <option value="3">1 year</option>
+                <option value="4">All time</option>
+                </select>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-3 mb-4">
+                    
+                        <div class="card text-center text-primary p-3">
+                            <h6>Total Bookings</h6>
+                            <h1 class="mt-2 mb-0">9</h1>
+                            <h4 class="mt-2 mb-0">12000$</h4>
+                        </div>
+                  
+                </div>
+
+                <div class="col-md-3 mb-4">
+                  
+                        <div class="card text-center text-success p-3">
+                            <h6>Active Bookings</h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                            <h4 class="mt-2 mb-0">1000$</h4>
+                        </div>
+                 
+                </div>
+
+                <div class="col-md-3 mb-4">
+                   
+                        <div class="card text-center text-danger p-3">
+                            <h6>Cancel Bookings</h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                            <h4 class="mt-2 mb-0">-1000$</h4>
+                        </div>
+                     <!-- #region -->
+                </div>
+
+        </div>
+
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                <h3>User Queries Analytics</h3>
+                <select class="form-select shadow-none bg-light w-auto">
+                <option value="1">Past 30 days</option>
+                <option value="2">Past 90 days</option>
+                <option value="3">1 year</option>
+                <option value="4">All time</option>
+                </select>
+            </div>
+            <div class="row mb-3">
+                <div class="col-md-3 mb-4">
+                    
+                        <div class="card text-center text-primary p-3">
+                            <h6>New Registrations</h6>
+                            <h1 class="mt-2 mb-0">2</h1>
+                           
+                        </div>
+                     </div>
+
+                <div class="col-md-3 mb-4">
+                  
+                        <div class="card text-center text-success p-3">
+                            <h6>Queries </h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                        </div>
+                      </div>
+
+                <div class="col-md-3 mb-4">
+                   
+                        <div class="card text-center text-primary p-3">
+                            <h6>Reviews</h6>
+                            <h1 class="mt-2 mb-0">5</h1>
+                        </div>
+                     </div>
+         </div>
+
+         <div class="d-flex align-items-center justify-content-between mb-4">
+                <h3>Users</h3>   
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-3 mb-4">
+                    
+                        <div class="card text-center text-info p-3">
+                            <h6>total Users</h6>
+                            <h1 class="mt-2 mb-0">15</h1>
+                           
+                        </div>
+                     </div>
+
+                <div class="col-md-3 mb-4">
+                  
+                        <div class="card text-center text-success p-3">
+                            <h6>Active Users </h6>
+                            <h1 class="mt-2 mb-0">7</h1>
+                        </div>
+                      </div>
+
+                <div class="col-md-3 mb-4">
+                   
+                        <div class="card text-center text-danger p-3">
+                            <h6>Unactive Users</h6>
+                            <h1 class="mt-2 mb-0">1</h1>
+                        </div>
+                     </div>
+
+                     <div class="col-md-3 mb-4">
+                   
+                   <div class="card text-center text-warning p-3">
+                       <h6>Unverified Users</h6>
+                       <h1 class="mt-2 mb-0">7</h1>
+                   </div>
+                </div>
+         </div>
+
+         
+
+         
+
+         
+
+
+
+
+        
+
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

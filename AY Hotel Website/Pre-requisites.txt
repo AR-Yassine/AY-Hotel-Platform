@@ -1,0 +1,61 @@
+#Front-end pre-requisites :
+----------------------------
+
+Homepage:
+---------
+.Font family: Merienda (weight: 400 and 700), Poppins (weight 400,500 and 600)
+.SwiperJs for Carousels
+.Custom Colors: #2ec1ac and #279e9c
+.Bootstrap Icons
+.Google map embed
+
+About us - Facilities page:
+----------------------------
+.Font family: Merienda (weight: 400 and 700), Poppins (weight 400,500 and 600)
+.SwiperJs for Carousels
+.Custom Colors: #2ec1ac and #279e9c
+
+Contact us:
+-----------
+.Font family: Merienda (weight: 400 and 700), Poppins (weight 400,500 and 600)
+.Custom Colors: #2ec1ac and #279e9c
+
+Rooms:
+------
+.Font family: Merienda (weight: 400 and 700), Poppins (weight 400,500 and 600)
+.Custom Colors: #2ec1ac and #279e9c
+
+#Backend pre-requisites:
+------------------------
+
+Admin Login Panel:
+------------------
+.Functional coding
+.Prepared statments
+.Splat operator(...)
+.Dynamic queries
+.Data filtration
+.Sessions
+.Image upload & Delete using AJAX
+
+Setting page:
+--------------
+.JavaScript & Ajax
+.Loops
+.Array
+
+Contact us:
+-----------
+.Debugging
+
+Facilities:
+-----------
+.Debugging
+
+Rooms:
+-------
+.JSON
+.Js
+.Debugging
+
+
